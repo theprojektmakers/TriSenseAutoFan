@@ -28,35 +28,7 @@ The Smart Fan Controller is an automated fan system that:
 | Buttons | Toggle mode, change speed |
 | Serial Monitor | Accepts commands: auto, manual, test |
 
-## Modes of Operation
+## About
 
-**Automatic Mode:** Adjusts speed based on temperature and targets person.  
-**Manual Mode:** User controls speed; direction still automatic.
-
-## How It Works
-
-**Presence Detection:** Based on ultrasonic distances, fan sweeps full or specific zones.
-
-**Speed Control:** Maps 20°C–35°C to throttle values (1100–2000 µs). Gradual changes using `smoothThrottle()`.
-
-**Manual Control:** 5 speed levels toggled with button, shown via LEDs.
-
-## Serial Commands
-
-*   `manual` – Switch to manual mode
-*   `auto` – Switch to automatic mode
-*   `test` – Toggle test mode (only in manual)
-
-## Self-Test and Diagnostics
-
-At startup, LEDs blink and servo sweeps. Test mode cycles through speeds and angles.
-
-- - -
-
-**
-
-### Thank You
-
-
-
-**
+Designed to be simple and just run.  
+Code is not perfect. design is still shitty  
